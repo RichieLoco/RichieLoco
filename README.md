@@ -152,8 +152,10 @@ Running a self-hosted AI inference, trading infrastructure rack and other things
 | Minisforum AI X1 470 Pro | 1TB, 128GB RAM, AMD Ryzen AI 9 HX 470 | Workhorse mini PC, EA development, MQL5 testing, Gaming (with DEG2 eGPU) |
 | Minisforum MS-S1 MAX | 2TB, 128GB unified RAM, AMD Ryzen AI Max+ 395 (Strix Halo) | Ubuntu, Local LLM inference (Ollama, CrewAI) |
 | Minisforum AI N5 Pro NAS | 84TB, 96GB RAM, AMD Ryzen AI 9 HX Pro 370 | Proxmox, n8n automation, Win11 VM (Algo Trading), HomeAssistant, Bookshelf, Focalboard, Immich, Samba, Gumroad License Server |
-| Minisforum UM890 Pro | 1TB, 64GB RAM, AMD Ryzen 9 8945HS | Secondary workhorse mini PC |
+| Minisforum UM890 Pro | 1TB, 64GB RAM, AMD Ryzen 9 8945HS | Secondary workhorse mini PC, currently up for sale |
 | Minisforum V3 | 1TB, 32GB RAM, AMD Ryzen 7 8840U | Working on the move! |
+| Dell Precision T7910 | 2TB NVMe, 128GB ECC RAM, 2x Intel Xeon E5-2640 v4, 2x NVIDIA Tesla V100 32GB (64GB VRAM) | CUDA LLM inference box (llama.cpp, Ollama) |
+| 4x Lenovo ThinkCentre M720q | 256GB, 16GB RAM (each), Intel Core i5-8400T (each) | MQL5 Cloud Network compute agents, Proxmox HA Cluster |
 | Umbrel Home | 2TB, 16GB RAM, Intel N150 | UmbrelOS, Bitcoin Node, Bassin, NerdQaxe++, Public Pool |
 | UGREEN NASync DXP2800 NAS | 16TB, 8GB RAM, Intel N100 | 3D Print Server |
 | Raspberry Pi 5 | 16GB RAM | Ubuntu, Forex/Equities/Crypto Trading Machine |
