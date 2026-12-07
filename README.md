@@ -150,9 +150,9 @@ Running a self-hosted AI inference, trading infrastructure rack and other things
 | Machine | Spec (ROM, RAM, CPU) | Role |
 |---------|------|------|
 | Minisforum AI X1 470 Pro | 1TB, 128GB RAM, AMD Ryzen AI 9 HX 470 | Workhorse mini PC, EA development, MQL5 testing, Gaming (with DEG2 eGPU) |
-| Minisforum MS-S1 MAX | 2TB, 128GB unified RAM, AMD Ryzen AI Max+ 395 (Strix Halo) | Ubuntu, Local LLM inference (Ollama, CrewAI) |
+| Minisforum MS-S1 MAX | 2TB, 128GB unified RAM, AMD Ryzen AI Max+ 395 (Strix Halo) | Ubuntu, Local LLM inference (Ollama, CrewAI, Hermes Agent) |
 | Minisforum AI N5 Pro NAS | 84TB, 96GB RAM, AMD Ryzen AI 9 HX Pro 370 | Proxmox, n8n automation, Win11 VM (Algo Trading), HomeAssistant, Bookshelf, Focalboard, Immich, Samba, Gumroad License Server |
-| Minisforum UM890 Pro | 1TB, 64GB RAM, AMD Ryzen 9 8945HS | Secondary workhorse mini PC, currently up for sale |
+| Minisforum UM890 Pro | 1TB, 64GB RAM, AMD Ryzen 9 8945HS | Secondary workhorse mini PC, currently up for sale... SOLD! |
 | Minisforum V3 | 1TB, 32GB RAM, AMD Ryzen 7 8840U | Working on the move! |
 | Dell Precision T7910 | 2TB NVMe, 128GB ECC RAM, 2x Intel Xeon E5-2640 v4, 2x NVIDIA Tesla V100 32GB (64GB VRAM) | CUDA LLM inference box (llama.cpp, Ollama) |
 | 4x Lenovo ThinkCentre M720q | Each with 256GB, 16GB RAM, Intel Core i5-8400T | MQL5 Cloud Network compute agents, Proxmox HA Cluster |
@@ -165,7 +165,7 @@ Running a self-hosted AI inference, trading infrastructure rack and other things
 | Raspberry Pi 4B | 8GB RAM | Cloudflare tunnel, Nginx Proxy Manager |
 | Raspberry Pi 4B | 8GB RAM | Web Server, WordPress |
 | Raspberry Pi 4B | 8GB RAM | Kali Linux, Ethical Hacking |
-| Raspberry Pi 4B | 4GB RAM | (with screen) Home surveillance |
+| Raspberry Pi 4B | 4GB RAM | (with screen) Frigate, Home surveillance |
 | Raspberry Pi 4B | 4GB RAM | Pi-hole, VPN |
 
 All in a **GeeekPi DeskPi RackMate T2** with a 7.84" 1280x400 touchscreen for the trading floor dashboard.
